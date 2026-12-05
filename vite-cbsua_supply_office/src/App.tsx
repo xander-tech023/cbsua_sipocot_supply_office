@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import loginDocument from './html/index.html?raw'
 import logo from './Image/logo.png'
 import './CSS/style.css'
@@ -23,10 +24,13 @@ function App() {
   }, [])
 
   return (
-    <div
-      className="font-sans min-h-screen"
-      dangerouslySetInnerHTML={{ __html: loginMarkup }}
-    />
+    <>
+      <div
+        className="font-sans min-h-screen"
+        dangerouslySetInnerHTML={{ __html: loginMarkup }}
+      />
+      <Analytics />
+    </>
   )
 }
 
